@@ -3,7 +3,7 @@
 
 package:
   name: r-funr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e998fa1d773804e990553be2d3d2712d3c826725c5df320fe48acfa45668b286
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
